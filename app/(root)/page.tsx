@@ -1,4 +1,5 @@
 import TradingViewWidget from "@/components/TradingViewWidget";
+import HelloWorld from "@/components/HelloWorld";
 import {
     HEATMAP_WIDGET_CONFIG,
     MARKET_DATA_WIDGET_CONFIG,
@@ -11,6 +12,9 @@ const Home = () => {
 
     return (
         <div className="flex min-h-screen home-wrapper">
+            <div className="w-full bg-primary/10 border-b border-primary/20 px-6 py-3 flex items-center justify-center">
+                <HelloWorld />
+            </div>
             <section className="grid w-full gap-8 home-section">
                 <div className="md:col-span-1 xl:col-span-1">
                     <TradingViewWidget
